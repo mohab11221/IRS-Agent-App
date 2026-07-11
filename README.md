@@ -13,4 +13,4 @@ Cross-platform mobile application (Flutter) for venue operators (cinemas, theate
 Flutter · Dart · BLoC/Cubit · Dio · SignalR (WebSockets) · Camera/QR Scanner · Flutter Secure Storage
 
 ## Related Project
-This app works alongside the **User App**, used by customers to browse, book, and pay for tickets: [رابط مستودع الـ User هنا]
+This app works alongside the **User App**, used by customers to browse, book, and pay for tickets: https://github.com/mohab11221/IRS-User-App
