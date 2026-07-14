@@ -14,3 +14,6 @@ Flutter · Dart · BLoC/Cubit · Dio · SignalR (WebSockets) · Camera/QR Scanne
 
 ## Related Project
 This app works alongside the **User App**, used by customers to browse, book, and pay for tickets: https://github.com/mohab11221/IRS-User-App
+
+## 🎥 Demo Video
+[Watch the demo](https://youtube.com/shorts/6zcSOo5_bmc?feature=share)
